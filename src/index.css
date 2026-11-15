@@ -1,0 +1,199 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* ---------- Theme tokens (RGB triplets so Tailwind opacity works) ---------- */
+:root {
+  /* Light: White + Teal + Cream */
+  --bg: 255 254 247; /* #FFFEF7 */
+  --alt: 245 245 235; /* #F5F5EB */
+  --card: 255 255 255; /* #FFFFFF */
+  --brand: 13 148 136; /* #0D9488 */
+  --accent: 19 78 74; /* #134E4A */
+  --heading: 31 41 55; /* #1F2937 */
+  --body: 71 85 105; /* #475569 */
+  --line: 229 231 235; /* #E5E7EB */
+}
+
+.dark {
+  /* Dark: Steel Blue + Silver */
+  --bg: 16 24 39; /* #101827 */
+  --alt: 30 41 59; /* #1E293B */
+  --card: 36 49 72; /* subtle lift over #1E293B */
+  --brand: 59 130 160; /* #3B82A0 */
+  --accent: 125 211 252; /* #7DD3FC */
+  --heading: 226 232 240; /* #E2E8F0 */
+  --body: 203 213 225;
+  --line: 51 65 85; /* #334155 */
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  body {
+    @apply bg-bg font-sans text-body antialiased transition-colors duration-300;
+    overflow-x: hidden;
+  }
+  section[id] {
+    scroll-margin-top: 4.5rem;
+  }
+  h1,
+  h2,
+  h3,
+  h4 {
+    @apply font-display text-heading;
+  }
+  ::selection {
+    background: rgb(var(--brand) / 0.3);
+  }
+}
+
+@layer components {
+  .section-pad {
+    @apply px-4 py-20 sm:px-6 md:py-28 lg:px-8;
+  }
+  .container-x {
+    @apply mx-auto w-full max-w-6xl;
+  }
+  .card3d {
+    @apply rounded-2xl border border-line bg-card shadow-soft;
+  }
+  .glass {
+    @apply border border-line/70 bg-card/70 backdrop-blur-xl;
+  }
+  .gradient-text {
+    @apply bg-gradient-to-r from-brand to-accent bg-clip-text text-transparent;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-gradient-to-r from-brand to-accent px-6 py-3 text-sm font-semibold text-white shadow-soft transition duration-300 hover:-translate-y-0.5 hover:shadow-glow focus:outline-none focus-visible:ring-2 focus-visible:ring-brand focus-visible:ring-offset-2 focus-visible:ring-offset-bg disabled:cursor-not-allowed disabled:opacity-60 disabled:hover:translate-y-0;
+  }
+  .btn-outline {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-brand/50 bg-card/60 px-6 py-3 text-sm font-semibold text-heading backdrop-blur transition duration-300 hover:-translate-y-0.5 hover:border-brand hover:bg-brand/10 focus:outline-none focus-visible:ring-2 focus-visible:ring-brand;
+  }
+  .chip {
+    @apply inline-flex items-center gap-1.5 rounded-full border border-line bg-alt/80 px-3 py-1 text-xs font-medium text-heading;
+  }
+  .input-field {
+    @apply w-full rounded-xl border border-line bg-bg/70 px-4 py-3 text-sm text-heading outline-none transition placeholder:text-body/60 focus:border-brand focus:ring-2 focus:ring-brand/30;
+  }
+}
+
+/* ---------- 3D helpers ---------- */
+.tilt-card {
+  position: relative;
+  transition: transform 0.18s ease-out;
+  will-change: transform;
+}
+.tilt-card::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.3s;
+  background: radial-gradient(
+    circle at var(--gx, 50%) var(--gy, 50%),
+    rgb(255 255 255 / 0.22),
+    transparent 55%
+  );
+}
+.tilt-card:hover::after {
+  opacity: 1;
+}
+.depth-1 {
+  transform: translateZ(18px);
+}
+.depth-2 {
+  transform: translateZ(36px);
+}
+.depth-3 {
+  transform: translateZ(56px);
+}
+
+/* Rotating wireframe cube */
+.cube {
+  position: relative;
+  width: var(--s, 60px);
+  height: var(--s, 60px);
+  transform-style: preserve-3d;
+  animation: cube-spin var(--d, 20s) linear infinite;
+}
+.cube > span {
+  position: absolute;
+  inset: 0;
+  border: 1.5px solid rgb(var(--brand) / 0.5);
+  background: rgb(var(--brand) / 0.07);
+  backdrop-filter: blur(1px);
+}
+.cube > span:nth-child(1) { transform: translateZ(calc(var(--s) / 2)); }
+.cube > span:nth-child(2) { transform: rotateY(180deg) translateZ(calc(var(--s) / 2)); }
+.cube > span:nth-child(3) { transform: rotateY(90deg) translateZ(calc(var(--s) / 2)); }
+.cube > span:nth-child(4) { transform: rotateY(-90deg) translateZ(calc(var(--s) / 2)); }
+.cube > span:nth-child(5) { transform: rotateX(90deg) translateZ(calc(var(--s) / 2)); }
+.cube > span:nth-child(6) { transform: rotateX(-90deg) translateZ(calc(var(--s) / 2)); }
+
+@keyframes cube-spin {
+  from { transform: rotateX(0deg) rotateY(0deg); }
+  to { transform: rotateX(360deg) rotateY(360deg); }
+}
+@keyframes float-y {
+  0%, 100% { translate: 0 0; }
+  50% { translate: 0 -22px; }
+}
+@keyframes blob-move {
+  0%, 100% { transform: translate3d(0, 0, 0) scale(1); }
+  50% { transform: translate3d(40px, -30px, 0) scale(1.12); }
+}
+@keyframes grid-flow {
+  from { background-position: 0 0; }
+  to { background-position: 0 60px; }
+}
+/* Orbit: item circles around the Y axis and counter-rotates to keep facing the viewer */
+@keyframes orbit {
+  from { transform: rotateY(0deg) translateZ(var(--r)) rotateY(0deg); }
+  to { transform: rotateY(360deg) translateZ(var(--r)) rotateY(-360deg); }
+}
+@keyframes ring-pulse {
+  0%, 100% { opacity: 0.35; transform: scale(1); }
+  50% { opacity: 0.75; transform: scale(1.04); }
+}
+@keyframes sheen {
+  from { transform: translateX(-120%) skewX(-20deg); }
+  to { transform: translateX(260%) skewX(-20deg); }
+}
+
+.float-slow { animation: float-y 7s ease-in-out infinite; }
+.float-mid { animation: float-y 5s ease-in-out infinite; }
+
+.perspective-grid {
+  background-image:
+    linear-gradient(rgb(var(--brand) / 0.28) 1px, transparent 1px),
+    linear-gradient(90deg, rgb(var(--brand) / 0.28) 1px, transparent 1px);
+  background-size: 60px 60px;
+  animation: grid-flow 3s linear infinite;
+  mask-image: linear-gradient(to top, black 10%, transparent 85%);
+  -webkit-mask-image: linear-gradient(to top, black 10%, transparent 85%);
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 10px; }
+::-webkit-scrollbar-track { background: rgb(var(--bg)); }
+::-webkit-scrollbar-thumb {
+  background: rgb(var(--brand) / 0.55);
+  border-radius: 999px;
+  border: 2px solid rgb(var(--bg));
+}
+
+/* Respect reduced-motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
