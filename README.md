@@ -2,7 +2,7 @@
 # Anuj Kumar | Portfolio Website
 
 <p align="center">
-  <img src="public/images/profile/profile.png" width="190" height="190" alt="Anuj Kumar Profile Photo" />
+  <img src="public/images/profile/profile.png" width="190" height="190" border-radius="50%" alt="Anuj Kumar Profile Photo" />
 </p>
 
 <p align="center">
