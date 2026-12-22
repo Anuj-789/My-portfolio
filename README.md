@@ -13,7 +13,7 @@
 </p>
 
 <p align="center">
-  <b>Creative Developer | Full Stack Developer | 3D Web Enthusiast</b>
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=18&pause=1000&color=00D9FF&center=true&vCenter=true&width=750&lines=Creative+Developer+%7C+Full+Stack+Developer+%7C+3D+Web+Enthusiast" alt="Creative Developer | Full Stack Developer | 3D Web Enthusiast" />
 </p>
 
 <p align="center">
