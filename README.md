@@ -90,13 +90,6 @@ The portfolio combines creativity, functionality and modern technologies to deli
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
 </p>
 
-### 🚀 Additional Technologies
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Three.js-191970?style=for-the-badge&logo=threedotjs&logoColor=white"/>
-  <img src="https://img.shields.io/badge/REST_API-000080?style=for-the-badge"/>
-  <img src="https://img.shields.io/badge/MyMail_API-191970?style=for-the-badge"/>
-</p>
 
 ---
 
