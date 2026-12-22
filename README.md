@@ -2,11 +2,10 @@
 # Anuj Kumar | Portfolio Website
 
 <p align="center">
- <img src="public/images/profile/profile.png"
-     width="190"
-     height="190"
-     alt="Anuj Kumar image"
-     style="border-radius: 100; object-fit: cover; border: 4 solid #00D9FF;" />
+  <img src="https://github.com/Anuj-789/My-portfolio/raw/main/public/images/profile/profile.png"
+       width="190"
+       alt="Anuj Kumar"
+  />
 </p>
 
 <p align="center">
