@@ -1,7 +1,7 @@
 
 # Anuj Kumar | Portfolio Website
 
-<p align="center">
+<p align="left">
   <img src="https://github.com/Anuj-789/My-portfolio/raw/main/public/images/profile/profile.png"
        width="190"
        alt="Anuj Kumar"
