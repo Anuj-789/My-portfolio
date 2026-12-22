@@ -6,7 +6,7 @@
      width="190"
      height="190"
      alt="Anuj Kumar image"
-     style="border-radius: 50%; object-fit: cover; border: 4px solid #00D9FF;" />
+     style="border-radius: 100; object-fit: cover; border: 4 solid #00D9FF;" />
 </p>
 
 <p align="center">
