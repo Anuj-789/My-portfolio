@@ -1,5 +1,5 @@
 
-# 🚀 Anuj Kumar | 3D Interactive Developer Portfolio
+# Anuj Kumar | Portfolio Website
 
 <p align="center">
   <img src="public/images/profile/profile.png" width="190" height="190" alt="Anuj Kumar Profile Photo" />
