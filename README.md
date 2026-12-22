@@ -100,41 +100,43 @@ The main goal is to combine creativity, functionality and modern web technologie
 
 ---
 
-## 📂 Project Structure
+<p align="center">
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=500&lines=%F0%9F%93%82+Project+Structure" alt="Project Structure" />
+</p>
 
 ```text
-My-portfolio/
+🚀 My-portfolio/
 │
-├── backend/
-│   ├── config/
+├── 📁 backend/
+│   ├── 📁 config/
 │   │   └── index.js
-│   ├── controllers/
+│   ├── 📁 controllers/
 │   │   └── contactController.js
-│   ├── middleware/
+│   ├── 📁 middleware/
 │   │   ├── rateLimiter.js
 │   │   └── validateContact.js
-│   ├── routes/
+│   ├── 📁 routes/
 │   │   └── contactRoutes.js
-│   ├── services/
+│   ├── 📁 services/
 │   │   └── mymailService.js
 │   ├── .env.example
 │   ├── package.json
 │   ├── server.js
 │   └── vercel.json
 │
-├── public/
-│   ├── certificates/
-│   ├── images/
-│   │   ├── profile/
+├── 📁 public/
+│   ├── 📁 certificates/
+│   ├── 📁 images/
+│   │   ├── 📁 profile/
 │   │   │   └── profile.png
-│   │   └── projects/
-│   └── resume/
+│   │   └── 📁 projects/
+│   └── 📁 resume/
 │
-├── src/
-│   ├── components/
-│   ├── data/
-│   ├── hooks/
-│   ├── sections/
+├── 📁 src/
+│   ├── 📁 components/
+│   ├── 📁 data/
+│   ├── 📁 hooks/
+│   ├── 📁 sections/
 │   ├── App.jsx
 │   ├── index.css
 │   └── main.jsx
