@@ -1,3 +1,4 @@
+
 import {
   Code2,
   Layout,
@@ -9,6 +10,7 @@ import {
   Link2,
   FlaskConical,
 } from 'lucide-react';
+
 import {
   SiJavascript,
   SiPython,
@@ -25,10 +27,12 @@ import {
   SiGithub,
   SiGithubactions,
   SiPostman,
+  SiDocker,
 } from 'react-icons/si';
-import { FaHtml5, FaCss3Alt, FaMicrosoft } from 'react-icons/fa';
 
-// ---------- Technical Skills (exact categories from the finalized content) ----------
+import { FaHtml5, FaCss3Alt } from 'react-icons/fa';
+
+// ---------- Technical Skills ----------
 export const skillCategories = [
   {
     title: 'Programming Languages',
@@ -62,6 +66,7 @@ export const skillCategories = [
       'Git',
       'GitHub',
       'GitHub Actions',
+      'Docker',
       'Data Structures and Algorithms (DSA)',
       'Object-Oriented Programming (OOP)',
     ],
@@ -69,11 +74,11 @@ export const skillCategories = [
   {
     title: 'Other Technologies',
     icon: Brain,
-    items: ['Artificial Intelligence (AI)', 'Microsoft Azure'],
+    items: ['Artificial Intelligence (AI)'],
   },
 ];
 
-// ---------- Tech Stack showcase (logos). color: null => uses current text colour ----------
+// ---------- Tech Stack Showcase ----------
 export const techStackGroups = [
   {
     title: 'Frontend',
@@ -110,8 +115,8 @@ export const techStackGroups = [
       { name: 'Git', icon: SiGit, color: '#F05032' },
       { name: 'GitHub', icon: SiGithub, color: null },
       { name: 'GitHub Actions', icon: SiGithubactions, color: '#2088FF' },
+      { name: 'Docker', icon: SiDocker, color: '#2496ED' },
       { name: 'Postman', icon: SiPostman, color: '#FF6C37' },
-      { name: 'Microsoft Azure', icon: FaMicrosoft, color: '#0078D4' },
     ],
   },
   {
