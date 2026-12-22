@@ -2,68 +2,98 @@
 # 🚀 Anuj Kumar | 3D Interactive Developer Portfolio
 
 <p align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=24&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Anuj+Kumar+%F0%9F%91%8B;Full+Stack+Developer;React+%7C+Three.js+%7C+Node.js;Building+Creative+Digital+Experiences" alt="Typing SVG" />
+  <img src="public/images/profile/profile.png" width="190" height="190" alt="Anuj Kumar Profile Photo" />
 </p>
 
 <p align="center">
-  A modern, immersive and interactive 3D portfolio showcasing my skills, projects, achievements and development journey.
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=26&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Hi%2C+I'm+Anuj+Kumar+%F0%9F%91%8B;Full+Stack+Developer;React+%7C+Three.js+%7C+Node.js;Building+Immersive+3D+Experiences" alt="Animated Introduction" />
+</p>
+
+<p align="center">
+  <b>Creative Developer | Full Stack Developer | 3D Web Enthusiast</b>
+</p>
+
+<p align="center">
+  Building immersive digital experiences with creativity, modern technologies and interactive 3D designs.
 </p>
 
 <p align="center">
   <a href="https://my-portfolio-woad-eta-x5impxnguw.vercel.app/#home">
-    <img src="https://img.shields.io/badge/LIVE_PORTFOLIO-Visit_Now-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" />
+    <img src="https://img.shields.io/badge/🌐_LIVE_PORTFOLIO-Explore_Now-00D9FF?style=for-the-badge" />
   </a>
-  <a href="https://github.com/Anuj-789/My-portfolio">
-    <img src="https://img.shields.io/badge/GITHUB-Repository-181717?style=for-the-badge&logo=github" />
+  <a href="https://github.com/Anuj-789">
+    <img src="https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github" />
+  </a>
+  <a href="https://www.linkedin.com/in/anuj-k-549184327ab">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin" />
   </a>
 </p>
 
 ---
 
-## 🌐 Live Demo
+## 🌐 Live Portfolio
 
-🔗 **[Explore My Portfolio](https://my-portfolio-woad-eta-x5impxnguw.vercel.app/#home)**
+<p align="center">
+  <a href="https://my-portfolio-woad-eta-x5impxnguw.vercel.app/#home">
+    <img src="https://img.shields.io/badge/VISIT_MY_3D_PORTFOLIO-Click_Here-00D9FF?style=for-the-badge&logo=vercel" />
+  </a>
+</p>
+
+🔗 https://my-portfolio-woad-eta-x5impxnguw.vercel.app/#home
 
 ---
 
-## ✨ Features
+## ✨ About The Project
 
-- 🎨 Modern and immersive 3D-inspired UI.
+Welcome to my personal **3D Interactive Developer Portfolio**!
+
+This portfolio is designed to showcase my technical skills, projects, certifications, achievements and development journey through a modern and immersive user experience.
+
+The main goal is to combine creativity, functionality and modern web technologies to create an engaging digital presence.
+
+## 🎯 Key Features
+
 - 🌌 Interactive 3D backgrounds and visual elements.
+- 🎨 Modern and immersive user interface.
 - 📱 Fully responsive design.
 - 🌓 Dark and Light theme support.
+- 🚀 Interactive projects showcase.
 - 👨‍💻 Technical skills and technology showcase.
-- 🚀 Projects showcase with images and details.
-- 🏆 Achievements and certifications section.
+- 🏆 Certifications and achievements section.
 - 🎓 Education and experience sections.
 - 📄 Resume viewing and download.
 - 📬 Backend-powered contact form.
 - 🛡️ Contact form validation and rate limiting.
-- ⚡ Fast performance with Vite.
+- ⚡ Fast performance using Vite.
 
 ---
 
 ## 🛠️ Tech Stack
 
 ### Frontend
-<p>
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,vite" />
 </p>
 
 ### Backend
-<p>
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=nodejs,express" />
 </p>
 
 ### Tools & Platforms
-<p>
+
+<p align="left">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,vercel" />
 </p>
 
 ### Additional Technologies
+
 - Three.js / React Three Fiber
 - REST API
 - MyMail API
+- Responsive Web Design
 
 ---
 
@@ -71,12 +101,19 @@
 
 ```text
 My-portfolio/
+│
 ├── backend/
 │   ├── config/
+│   │   └── index.js
 │   ├── controllers/
+│   │   └── contactController.js
 │   ├── middleware/
+│   │   ├── rateLimiter.js
+│   │   └── validateContact.js
 │   ├── routes/
+│   │   └── contactRoutes.js
 │   ├── services/
+│   │   └── mymailService.js
 │   ├── .env.example
 │   ├── package.json
 │   ├── server.js
@@ -86,6 +123,7 @@ My-portfolio/
 │   ├── certificates/
 │   ├── images/
 │   │   ├── profile/
+│   │   │   └── profile.png
 │   │   └── projects/
 │   └── resume/
 │
@@ -99,12 +137,13 @@ My-portfolio/
 │   └── main.jsx
 │
 ├── .gitignore
+├── README.md
 ├── index.html
 ├── package.json
+├── package-lock.json
 ├── postcss.config.js
 ├── tailwind.config.js
-├── vite.config.js
-└── README.md
+└── vite.config.js
 ```
 
 ---
@@ -115,6 +154,7 @@ My-portfolio/
 
 ```bash
 git clone https://github.com/Anuj-789/My-portfolio.git
+
 cd My-portfolio
 ```
 
@@ -144,7 +184,7 @@ MYMAIL_TO_NAME_FIELD=toName
 CLIENT_ORIGIN=http://localhost:5173
 ```
 
-**Security:** Never commit your `.env` file or expose API keys in frontend code.
+**Security:** Never upload your `.env` file or expose secret API keys in frontend code.
 
 ### 5. Run the Project
 
@@ -160,18 +200,20 @@ Backend: `http://localhost:5000`
 
 ## 📧 Contact Form Architecture
 
+The portfolio uses a backend-powered contact form with secure email integration.
+
 ```text
-React Frontend
-      |
-      v
-Express Backend
-  /api/contact
-      |
-      v
-   MyMail API
-      |
-      v
-  Email Inbox
+      React Frontend
+            |
+            v
+     Express Backend
+       /api/contact
+            |
+            v
+        MyMail API
+            |
+            v
+        Email Inbox
 ```
 
 ### Backend Features
@@ -182,50 +224,65 @@ Express Backend
 - Separate email service.
 - Environment-based API credentials.
 
+The MyMail API key stays securely inside backend environment variables.
+
 ---
 
-## 📁 Assets
+## 📁 Assets & Resources
 
 | Asset | Location |
 |---|---|
-| Profile Photo | `public/images/profile/` |
+| Profile Photo | `public/images/profile/profile.png` |
 | Project Images | `public/images/projects/` |
 | Certificates | `public/certificates/` |
 | Resume | `public/resume/` |
 
-Update portfolio content through the files inside `src/data/`.
+Portfolio information can be updated inside `src/data/`.
 
 ---
 
 ## ☁️ Deployment
 
-### Frontend
+### Frontend Deployment
 
-- Platform: Vercel
-- Build command: `npm run build`
-- Output directory: `dist`
+**Platform:** Vercel
 
-Configure:
+Build command:
+
+```bash
+npm run build
+```
+
+Output directory:
+
+```text
+dist
+```
+
+Frontend environment variable:
 
 ```env
 VITE_API_URL=https://your-backend-url
 ```
 
-### Backend
+### Backend Deployment
 
-- Platform: Render / Railway
+**Supported Platforms:** Render / Railway
+
 - Root directory: `backend`
 - Start command: `npm start`
-
-Configure backend environment variables and set `CLIENT_ORIGIN` to your frontend URL.
+- Configure backend environment variables.
+- Set `CLIENT_ORIGIN` to your deployed frontend URL.
 
 ---
 
 ## 👨‍💻 About Me
 
-Hi, I'm **Anuj Kumar**, a passionate developer interested in creating modern web applications, interactive interfaces and innovative digital experiences.
+Hey! I'm **Anuj Kumar**, a passionate developer who loves building modern web applications, interactive interfaces and creative digital experiences.
 
-I enjoy exploring new technologies, solving problems and turning creative ideas into real-world applications.
+I enjoy exploring new technologies, developing full-stack applications and transforming ideas into real-world projects.
+
+I believe in continuous learning, creativity and building meaningful digital experiences.
 
 ---
 
@@ -233,19 +290,26 @@ I enjoy exploring new technologies, solving problems and turning creative ideas 
 
 <p align="center">
   <a href="https://github.com/Anuj-789">
-    <img src="https://img.shields.io/badge/GitHub-Anuj--789-181717?style=for-the-badge&logo=github" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://www.linkedin.com/in/anuj-k-549184327ab">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
   </a>
   <a href="https://my-portfolio-woad-eta-x5impxnguw.vercel.app/#home">
-    <img src="https://img.shields.io/badge/Portfolio-Live_Demo-00D9FF?style=for-the-badge&logo=vercel" />
+    <img src="https://img.shields.io/badge/Portfolio-00D9FF?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
 
 ---
 
 <p align="center">
-  ⭐ If you like this project, don't forget to star the repository!
+  ⭐ If you like my work, don't forget to star this repository!
 </p>
 
 <p align="center">
-  Made with ❤️ by <b>Anuj Kumar</b>
+  <b>Designed & Developed with ❤️ by Anuj Kumar</b>
+</p>
+
+<p align="center">
+  🚀 Turning Ideas Into Interactive Digital Experiences.
 </p>
